@@ -1,0 +1,33 @@
+body {
+    font-family: 'Segoe UI';
+    background-color: #f5f7fa;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+/* Hover */
+nav a:hover {
+    color: red;
+}
+
+/* Radio */
+input[type="radio"] {
+    margin: 5px;
+}
+
+/* Card styling */
+.card {
+    border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
